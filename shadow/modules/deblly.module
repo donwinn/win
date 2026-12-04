@@ -1,0 +1,11 @@
+#!name=debllyc
+#!desc=plugins
+
+[Rule]
+DOMAIN,lenglengyu.com,DIRECT
+
+[MITM]
+hostname = %APPEND% lenglengyu.com
+
+[Script]
+deblly=type=http-response,pattern=https://lenglengyu.com/app/supervip.php,requires-body=1,max-size=0,script-path=https://fastly.jsdelivr.net/gh/donwinn/win@main/shadow/scripts/deblly.js
