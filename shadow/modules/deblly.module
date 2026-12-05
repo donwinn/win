@@ -1,9 +1,6 @@
 #!name=debllyc
 #!desc=plugins
 
-[Rule]
-DOMAIN,lenglengyu.com,DIRECT
-
 [MITM]
 hostname = %APPEND% lenglengyu.com
 
