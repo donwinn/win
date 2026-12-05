@@ -6,4 +6,5 @@ hostname = %APPEND% lenglengyu.com
 
 [Script]
 debllyreq=type=http-request,pattern=https://lenglengyu.com/app/supervip.php,requires-body=1,max-size=0,script-path=Script/deblly.js
+
 debllyres=type=http-response,pattern=https://lenglengyu.com/app/supervip.php,requires-body=1,max-size=0,script-path=Script/deblly.js
